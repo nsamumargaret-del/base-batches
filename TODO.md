@@ -1,0 +1,6 @@
+- [x] Add 'content' field to guide objects in Guides.tsx
+- [x] Import Dialog components into Guides.tsx
+- [x] Add state for dialog open/close and selected guide
+- [x] Modify "Read Guide" button to open dialog
+- [x] Add Dialog component to display guide content
+- [x] Test the functionality by running the app

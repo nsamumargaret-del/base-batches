@@ -1,0 +1,6 @@
+- [x] Import Dialog components into Students.tsx
+- [x] Add state for dialog open/close and new student form data
+- [x] Create form in dialog with input fields for student details
+- [x] Modify "Add Student" button to open dialog
+- [x] Add submit handler to add new student to list
+- [x] Test the functionality by running the app

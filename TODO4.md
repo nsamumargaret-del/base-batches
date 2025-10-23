@@ -1,0 +1,4 @@
+- [x] Add state for selected student and details dialog
+- [x] Modify "View Details" button to open dialog with student info
+- [x] Create dialog to display detailed student information
+- [x] Test the functionality by running the app

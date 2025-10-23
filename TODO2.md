@@ -1,0 +1,2 @@
+- [x] Modify "Visit Website" button to open university website in new tab
+- [x] Test the functionality by running the app

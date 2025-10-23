@@ -1,0 +1,3 @@
+- [x] Add Zambian universities to the universities array
+- [x] Ensure search functionality works for Zambian universities
+- [x] Test searching for Zambian universities
